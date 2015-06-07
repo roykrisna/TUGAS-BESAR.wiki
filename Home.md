@@ -2,16 +2,19 @@
 ***
 
 KondisiRuang
-private int panjang;
+
+***
+
+private int panjang
 Set Panjang
 GetPanjang
 
-private int lebar;
+private int lebar
 SetLebar
 GetLebar
 
 
-private int kondisiLantai;
+private int kondisiLantai
 SetKondisiLantai
 GetKondisiLantai
 
@@ -21,65 +24,65 @@ SetKondisiDinding
 GetKondisiDindinh
 
 
-private int kondisiAtap;
+private int kondisiAtap
 SetKondisiAtap
 GetKondisiAtap
 
 
-private int kondisiPintu;
+private int kondisiPintu
 Set KondisiPintu
 GetKondisiPintu
 
 
-private int kondisiJendela;
+private int kondisiJendela
 SetKondisiJendela
 GetKondisiJendela
 
 
-private int sirkulasiUdara;
+private int sirkulasiUdara
 Setsirkulasiudara
 GetSirkulasiUdara
 
 
-private int nilaiPencahayaan;
+private int nilaiPencahayaan
 setNilaipencahayaan
 getNilaiPencahayaan
 
 
-private int kelembaban;
+private int kelembaban
 setkelembaban
 getKelembaban
 
 
-private int suhu;
+private int suhu
 setSuhu
 getSuhu
 
 
-private int kebisingan;
+private int kebisingan
 setKebisingan
 getKebisingan
 
 
-private int bau;
+private int bau
 setBau
 getBau
 
 
-private int kebocoran;
+private int kebocoran
 setKebocoran
 getKebocoran
 
 
-private int kerusakan;
+private int kerusakan
 setKerusakan
 getKerusakan
 
 
-private int keausan;
+private int keausan
 setKeausan
 getKeausan
-private int kekokohan;
+private int kekokohan
 setKekokohan
 
 
@@ -89,33 +92,36 @@ KondisiRuang()
 ***
 Identitas_ruangan
 
-String namaruangan;
+***
+
+
+String namaruangan
 setNamaruangan
 getNamaRuangan
 
 
 
-String lokasi_ruangan;
+String lokasi_ruangan
 setLokasi_ruangan
 getLokasi_ruangan
 
 
-String program_studi;
+String program_studi
 setProgram_studi
 getProgram_studi
 
 
-int kunci_pintu;
+int kunci_pintu
 setkunci_pintu
 getKunci_pintu
 
 
-int jendela;
+int jendela
 setJendela
 getJendela
 
 
-int bahaya;
+int bahaya
 setBahaya
 getBahaya
 
@@ -124,22 +130,25 @@ identitas_ruangan()
 
 ***
 fasilitasruangan
-public int jumlahkursi;
+
+***
+
+public int jumlahkursi
 setJumlahkursi
 getJumlahkursi
 
 
-public int jumlahpintu;
+public int jumlahpintu
 setJumpintu
 getJumlahpintu
 
 
-public int jumlahjendela;
+public int jumlahjendela
 setJumlahkursi
 getJumlahkursi
 
 
-public int jumlahsteker;
+public int jumlahsteker
 setJumlahsteker
 getJumlahsteker
 
@@ -149,97 +158,97 @@ setKondisisteker
 getKondisisteker
 
 
-public int posisisteker;
+public int posisisteker
 setPosisiteker
 getPosisisteker
 
-public int jumlahkabellcd;
+public int jumlahkabellcd
 setJumlahkabelcd
 getJumlahkabellcd
 
 
-public int kondisikabellcd;
+public int kondisikabellcd
 setKondisikabellcd
 getKondisikabellcd
 
 
-public int posisikabellcd;
+public int posisikabellcd
 set posisikabellcd
 get posisikabellcd
 
 
-public int jumlahlampu;
+public int jumlahlampu
 set jumlahlampu
 get jumlahlampu
 
 
 
-public int kondisilampu;
+public int kondisilampu
 set kondisilampu
 get kondisilampu
 
 
-public int posisilampu;
+public int posisilampu
 set posisilampu
 get posisilampu
 
 
-public int jumlahkipasangin;
+public int jumlahkipasangin
 set jumlahkipasangin
 get jumlahkipasangin
 
 
-public int kondisikipasangin;
+public int kondisikipasangin
 set kondisikipasangin
 get kondisikipasangin
 
 
-public int posisikipasangin;
+public int posisikipasangin
 set posisikipasangin
 get posisikipasangin
 
 
-public int jumlahac;
+public int jumlahac
 set jumlahac
 get jumlahac
 
 
-public int kondisiac;
+public int kondisiac
 set kondisiac
 get kondisiac
 
 
-public int posisiac;
+public int posisiac
 set posisiac
 get posisiac
 
 
-public double banwidth;
+public double banwidth
 set banwidth
 get banwidth
 
 
-public int jumlahcctv;
+public int jumlahcctv
 set jumlahcctv
 get jumlahcctv
 
 
-public int kondisicctv;
-set kondisicctv;
-get kondisicctv;
+public int kondisicctv
+set kondisicctv
+get kondisicctv
 
 
-public int posisicctv;
+public int posisicctv
 set posisicctv
 get posisicctv
 
 
-public String SSID;
+public String SSID
 set SSID
 get SSID
 
 
-public int login;
+public int login
 set login
 get login
 
@@ -247,6 +256,9 @@ get login
 ***
 
 Input
+
+***
+
 Void insertdatakuncipintubahaya()
 
 Void simpan1()
@@ -261,102 +273,110 @@ Void readme()
 
 ***
 Input fasilitas ruangan
+
+***
+
 Void masukkan()
 Void tulis()
 Void readme()
 
 ***
 analisakondisiruang
-bentuk();
+
+***
+
+bentuk()
 
 
-bersih();
+bersih()
 
 
-udra();
+udra()
 
 
-lighting();
+lighting()
 
 
-lmbb();
+lmbb()
 
 
-bisingg();
+bisingg()
 
 
-bauuu();
+bauuu()
 
 
-rusak();
+rusak()
 
 
-bocor();
+bocor()
 
 
-aus();
+aus()
 
-kkoh();
+kkoh()
 
 
 ***
 
 analisaidentitasruangan
-insertdatakuncipintujendelabahaya();
+
+***
 
 
+insertdatakuncipintujendelabahaya()
+
+analisiskuncipintu()
 
 
+bahaya()
 
-analisiskuncipintu();
-
-
-bahaya();
-
-jendela();
+jendela()
 
 
 ***
 
 analisafasilitasruangan
-Analisiskelistrikan();
+
+***
+
+Analisiskelistrikan()
+
+Analisislcd()
 
 
+Analisislampu()
 
 
+Analisiskipasangin()
 
 
+Analisisac()
 
 
-Analisislcd();
+Analisisinternet()
 
 
-Analisislampu();
+Analisiscctv()
 
 
-Analisiskipasangin();
+pintu()
 
-
-Analisisac();
-
-
-Analisisinternet();
-
-
-Analisiscctv();
-
-
-pintu();
-
-jendela();
+jendela()
 
 
 ***
 interfacekondisi
+
+***
+
 Abstract void IntrfceKond()
 
 ***
 interfacefasilitas
+
+***
+
 Abstract void Interfacefasilitas()
 
 ***

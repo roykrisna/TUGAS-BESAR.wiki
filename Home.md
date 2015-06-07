@@ -258,6 +258,7 @@ get login
 Input
 
 ***
+class Input extends identitas_ruangan
 
 Void insertdatakuncipintubahaya()
 
@@ -284,6 +285,7 @@ Void readme()
 analisakondisiruang
 
 ***
+class analisakondisiruang extends inputkondisiruang implements interfaceKondisi
 
 bentuk()
 
@@ -322,7 +324,7 @@ kkoh()
 analisaidentitasruangan
 
 ***
-
+class analisis identitas ruangan extends Input
 
 insertdatakuncipintujendelabahaya()
 
@@ -339,6 +341,7 @@ jendela()
 analisafasilitasruangan
 
 ***
+class analisis fasilitas ruangan extends input fasilitas ruangan implements interface fasilitas
 
 Analisiskelistrikan()
 
@@ -384,3 +387,26 @@ Abstract void Interfacefasilitas()
 main1
 
 ***
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
